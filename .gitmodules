@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "extdepth"]
+	path = extdepth
+	url = https://github.com/trevor-harris/extdepth
+	registered = false
 [submodule "impala"]
 	path = impala
 	url = https://github.com/sandialabs/rimpala
